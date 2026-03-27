@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let's Chat | Authentification</title>
+    <!-- Include Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Include BoxIcons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background elements -->
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+
+    <div class="signup-container">
+        <div class="header">
+            <div class="logo">Let's Chat</div>
+            <div class="subtitle" id="authSubtitle">Rejoignez notre communauté aujourd'hui</div>
+        </div>
+
+        <form id="authForm">
+            <!-- Signup Fields -->
+            <div class="name-row" id="nameRow">
+                <div class="input-group">
+                    <input type="text" id="firstName" placeholder="Prénom">
+                    <i class='bx bx-user'></i>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="lastName" placeholder="Nom">
+                    <i class='bx bx-user'></i>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Adresse email" required>
+                <i class='bx bx-envelope'></i>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Mot de passe" required minlength="6">
+                <i class='bx bx-lock-alt'></i>
+            </div>
+
+            <!-- Signup Fields -->
+            <div class="input-group" id="confirmPasswordGroup">
+                <input type="password" id="confirmPassword" placeholder="Confirmer le mot de passe">
+                <i class='bx bx-check-shield'></i>
+            </div>
+            
+            <div class="error-message" id="errorMessage" style="display: none;"></div>
+
+            <button type="submit" class="btn-signup" id="authBtn">S'inscrire</button>
+        </form>
+
+        <div class="login-link">
+            <span id="toggleText">Déjà un compte ?</span> <a href="#" id="toggleAuthLink">Connectez-vous</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
